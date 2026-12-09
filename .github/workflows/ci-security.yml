@@ -16,7 +16,7 @@ jobs:
         run: docker build -t flask-health:${{ github.sha }} .
 
       - name: 3. Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           image-ref: 'flask-health:${{ github.sha }}'
           format: 'table'
